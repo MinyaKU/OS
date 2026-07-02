@@ -1,0 +1,6 @@
+{
+  "name": "Assembly OS Constructor",
+  "description": "Create, emulate, and download real 16-bit bootable Assembly x86 Operating Systems right in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
